@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shreeyash Sudhakar Jadhav — Computer Science & Data Science Undergraduate, Full-Stack, AI & Cloud Developer." />
+  <title>Shreeyash Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#top" class="logo">Shreeyash<span>.</span></a>
+
+      <nav class="nav" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+          <span id="themeIcon">☾</span>
+        </button>
+        <button id="menuToggle" class="icon-btn mobile-only" aria-label="Toggle menu" aria-expanded="false">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-content reveal">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1 class="hero-title">Shreeyash Jadhav</h1>
+        <p class="hero-subtitle">
+          Computer Science & Engineering (Data Science) undergraduate building scalable web applications, AI pipelines, and cloud infrastructure.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
+          <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container reveal">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a third-year Computer Science and Engineering (Data Science) student at
+              <strong>MIT Academy of Engineering (MITAOE)</strong>. My work sits at the intersection of
+              full-stack engineering, applied AI, and cloud architecture.
+            </p>
+            <p>
+              Whether I'm designing Retrieval-Augmented Generation (RAG) workflows, building Spring Boot
+              microservices, or configuring auto-scaling AWS deployments, I focus on writing clean,
+              maintainable code that solves real-world problems.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-label">Education</span>
+              <strong>B.Tech CSE (Data Science)</strong>
+              <span class="stat-sub">MIT Academy of Engineering</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-label">Focus Areas</span>
+              <strong>Full-Stack · AI/RAG · AWS</strong>
+              <span class="stat-sub">Java, Python, C++, Web & DevOps</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container reveal">
+        <h2 class="section-title">Experience</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Jun 2026 – Jul 2026</span>
+              <span class="timeline-location">Pune, India</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Frontend Web Development Intern</h3>
+              <p class="timeline-org">Campus Credentials Pvt Ltd</p>
+              <p>
+                Built the responsive frontend interface for a Blinkit clone web application, focusing on
+                clean component structure, intuitive product browsing, and smooth user interactions.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2026</span>
+              <span class="timeline-location">Program</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Technical Intern</h3>
+              <p class="timeline-org">Cisco Internship Programme</p>
+              <p>
+                Completed three specialized technical tracks and delivered an applied software project
+                demonstrating core networking and software engineering principles.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container reveal">
+        <h2 class="section-title">Selected Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-header">
+              <h3>RAG Document Q&A Pipeline</h3>
+              <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View RAG Project on GitHub">↗</a>
+            </div>
+            <p class="project-desc">
+              End-to-end Retrieval-Augmented Generation application featuring semantic vector search,
+              fast LLM inference, a Streamlit interface, and an automated pytest evaluation suite.
+            </p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>LangChain</li>
+              <li>Groq</li>
+              <li>FAISS</li>
+              <li>Streamlit</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>CollegePlacementPortal</h3>
+              <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View CollegePlacementPortal on GitHub">↗</a>
+            </div>
+            <p class="project-desc">
+              Backend microservice architecture (<code>company-service</code>) built with Spring Boot,
+              paired with Git/GitHub DevOps workflows and CI/CD pipeline automation.
+            </p>
+            <ul class="tag-list">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>Git / CI-CD</li>
+              <li>REST API</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Disha Sarathi</h3>
+              <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Disha Sarathi on GitHub">↗</a>
+            </div>
+            <p class="project-desc">
+              Multilingual AI voice livelihood assistant designed for India's PM-AJAY scheme, supporting
+              deterministic recommendations across Web, IVR, WhatsApp, and Assisted Kiosks in Hindi, Marathi, and English.
+            </p>
+            <ul class="tag-list">
+              <li>AI Voice</li>
+              <li>System Design</li>
+              <li>Multilingual</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>EduBridge (SIH)</h3>
+              <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View EduBridge on GitHub">↗</a>
+            </div>
+            <p class="project-desc">
+              Academia-Industry Collaboration Portal developed with Team Praarambh for Smart India Hackathon
+              to connect students, faculty, alumni, institutions, and industry recruiters.
+            </p>
+            <ul class="tag-list">
+              <li>Full-Stack</li>
+              <li>Collaboration</li>
+              <li>SIH</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>AWS Auto-Scaling Web Architecture</h3>
+              <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View AWS Architecture on GitHub">↗</a>
+            </div>
+            <p class="project-desc">
+              High-availability cloud deployment using multi-instance EC2 web servers behind an Application
+              Load Balancer with Auto Scaling Groups and CloudWatch CPU target-tracking policies.
+            </p>
+            <ul class="tag-list">
+              <li>AWS EC2</li>
+              <li>ALB</li>
+              <li>Auto Scaling</li>
+              <li>CloudWatch</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-header">
+              <h3>Blinkit Clone Frontend</h3>
+              <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Blinkit Clone on GitHub">↗</a>
+            </div>
+            <p class="project-desc">
+              Fast, responsive quick-commerce storefront interface built during the Campus Credentials
+              internship with modular layouts and interactive cart flows.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container reveal">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Languages</h3>
+            <ul class="tag-list">
+              <li>Java</li>
+              <li>Python</li>
+              <li>C++</li>
+              <li>JavaScript</li>
+              <li>HTML5 & CSS3</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>AI & Data Science</h3>
+            <ul class="tag-list">
+              <li>LangChain</li>
+              <li>RAG Pipelines</li>
+              <li>FAISS</li>
+              <li>Groq</li>
+              <li>Streamlit</li>
+              <li>pytest</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Backend & Cloud</h3>
+            <ul class="tag-list">
+              <li>Spring Boot</li>
+              <li>AWS EC2</li>
+              <li>Application Load Balancer</li>
+              <li>Auto Scaling</li>
+              <li>CloudWatch</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Tools & DevOps</h3>
+            <ul class="tag-list">
+              <li>Git & GitHub</li>
+              <li>GitHub Actions</li>
+              <li>GitHub Pages</li>
+              <li>VS Code</li>
+              <li>Canva</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-container reveal">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="contact-text">
+          Open to software engineering internships, AI/Data Science collaborations, and interesting technical builds.
+        </p>
+        <div class="contact-actions">
+          <a href="mailto:202401120049@mitaoe.ac.in" class="btn btn-primary">Send Email</a>
+          <button id="copyEmailBtn" class="btn btn-secondary" data-email="202401120049@mitaoe.ac.in">
+            Copy Email Address
+          </button>
+          <a href="https://github.com/Shree5325" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+            GitHub ↗
+          </a>
+        </div>
+        <p id="copyFeedback" class="copy-feedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Shreeyash Sudhakar Jadhav. Built with clean HTML, CSS & JS.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
